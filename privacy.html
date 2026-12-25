@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-inspector-id="html:98b473cd:0" style="transition: all, padding-right 300ms, padding-top 240ms cubic-bezier(0.4, 0, 0.2, 1) !important;"><head data-inspector-id="html:98b473cd:1">
+<meta charset="UTF-8" data-inspector-id="html:98b473cd:2">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-inspector-id="html:98b473cd:3">
+<title>隐私政策 · 星摇坊 StarRoll Studio</title>
+<meta name="description" content="星摇坊单机游戏隐私政策：无广告、无内购，游戏进度仅保存于本机，不收集个人信息。" data-inspector-id="html:98b473cd:4">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" data-inspector-id="html:98b473cd:5">
+<style>
+:root{
+  --bg:#f8f3e6;
+  --bg-soft:#f1e9d6;
+  --teal:#22554c;
+  --teal-deep:#173b35;
+  --gold:#d4a046;
+  --gold-soft:#e8c884;
+  --red:#c82423;
+  --ink:#3a2f2a;
+  --muted:#6b5f56;
+  --line:rgba(120,90,50,.18);
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--sans);background:var(--bg);color:var(--ink);
+  line-height:1.8;overflow-x:hidden;
+}
+img{display:block;max-width:100%;}
+a{text-decoration:none;color:inherit;}
+.container{width:min(760px,92%);margin:0 auto;}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(212,160,70,.10), transparent 32%),
+    radial-gradient(circle at 88% 72%, rgba(34,85,76,.10), transparent 36%),
+    var(--bg);
+}
+
+/* 导航 */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,243,230,.9);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand img{width:46px;height:46px;border-radius:12px;object-fit:cover;}
+.brand-name{font-family:var(--serif);font-weight:900;font-size:23px;color:var(--teal);line-height:1.1;}
+.brand-sub{font-size:12px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;}
+.nav-back{
+  font-size:15px;color:var(--teal);border:1px solid var(--teal);
+  padding:8px 18px;border-radius:999px;transition:all .2s;
+}
+.nav-back:hover{background:var(--teal);color:#fff;}
+
+/* 页头 */
+.page-head{padding:52px 0 26px;text-align:center;}
+.page-head .tag{
+  display:inline-block;font-size:13px;letter-spacing:.24em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:14px;
+}
+.page-head h1{
+  font-family:var(--serif);font-weight:900;color:var(--teal);
+  font-size:clamp(30px,4vw,40px);line-height:1.15;
+}
+.page-head .en{
+  display:block;font-family:var(--sans);font-weight:600;
+  font-size:16px;color:var(--teal-deep);letter-spacing:.06em;margin-top:8px;
+}
+.page-meta{margin-top:16px;font-size:14px;color:var(--muted);}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px;}
+.badges span{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;font-size:14px;color:var(--teal);
+}
+
+/* 正文 */
+.doc{padding:10px 0 60px;}
+section.block{margin-bottom:32px;}
+section.block h2{
+  font-family:var(--serif);font-weight:700;color:var(--teal);
+  font-size:20px;margin-bottom:12px;
+}
+section.block p{font-size:15.5px;margin-bottom:10px;}
+section.block ul{margin:0 0 10px 4px;list-style:none;}
+section.block ul li{position:relative;padding-left:22px;font-size:15.5px;margin-bottom:8px;}
+section.block ul li::before{
+  content:"";position:absolute;left:4px;top:12px;width:7px;height:7px;border-radius:50%;background:var(--gold);
+}
+strong{color:var(--teal-deep);}
+
+.notice{
+  background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:14px;padding:18px 20px;font-size:14.5px;color:var(--muted);
+}
+.contact-card{
+  background:linear-gradient(135deg,var(--teal),var(--teal-deep));
+  color:#fff;border-radius:22px;padding:28px 26px;margin-top:8px;
+}
+.contact-card h3{font-family:var(--serif);font-size:19px;margin-bottom:10px;color:var(--gold-soft);}
+.contact-card p{color:#e9e2d2;font-size:15px;}
+.contact-card .mail{
+  display:inline-block;margin-top:12px;font-size:16px;font-weight:600;color:#fff;
+  border-bottom:1px solid var(--gold-soft);padding-bottom:3px;
+}
+
+footer{background:var(--teal-deep);color:#e9e2d2;padding:26px 0;}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+footer .slogan{font-family:var(--serif);font-size:16px;color:var(--gold-soft);}
+footer .copy{font-size:13px;color:#b9c6c1;}
+
+@media (max-width:600px){
+  .brand-name{font-size:19px;}
+  .page-head{padding:36px 0 18px;}
+  section.block h2{font-size:18px;}
+}
+</style>
+<body data-inspector-id="html:98b473cd:6">
+
+<header data-inspector-id="html:98b473cd:7">
+  <div class="container nav" data-inspector-id="html:98b473cd:8">
+    <a class="brand" href="#top" data-inspector-id="html:98b473cd:9">
+      <img src="assets/logo.jpg" alt="星摇坊 Logo" />
+      <span data-inspector-id="html:98b473cd:11">
+        <span class="brand-name" data-inspector-id="html:98b473cd:12">星摇坊</span><br data-inspector-id="html:98b473cd:13">
+        <span class="brand-sub" data-inspector-id="html:98b473cd:14">StarRoll Studio</span>
+      </span>
+    </a>
+    <a class="nav-back" href="index.html" data-inspector-id="html:98b473cd:15">返回首页</a>
+  </div>
+</header>
+
+<div class="container page-head" id="top" data-inspector-id="html:98b473cd:16">
+  <span class="tag" data-inspector-id="html:98b473cd:17">Privacy Policy</span>
+  <h1 data-inspector-id="html:98b473cd:18">隐私政策<span class="en" data-inspector-id="html:98b473cd:19">Privacy Policy</span></h1>
+  <div class="page-meta" data-inspector-id="html:98b473cd:20">更新日期：2026 年 12 月 25 日 · 生效日期：2026 年 12 月 25 日</div>
+  <div class="badges" data-inspector-id="html:98b473cd:21">
+    <span data-inspector-id="html:98b473cd:22">单机离线运行</span>
+    <span data-inspector-id="html:98b473cd:23">无广告</span>
+    <span data-inspector-id="html:98b473cd:24">无内购付费</span>
+    <span data-inspector-id="html:98b473cd:25">不收集个人信息</span>
+  </div>
+</div>
+
+<main class="container doc" data-inspector-id="html:98b473cd:26">
+
+  <section class="block" data-inspector-id="html:98b473cd:27">
+    <h2 data-inspector-id="html:98b473cd:28">一、引言</h2>
+    <p data-inspector-id="html:98b473cd:29">本游戏是星摇坊（StarRoll Studio）开发的单机休闲游戏，<strong data-inspector-id="html:98b473cd:30">不含广告、不含内购付费项目</strong>。我们重视您的隐私，本政策简要说明本游戏在使用过程中对信息的处理方式。</p>
+    <p data-inspector-id="html:98b473cd:31">使用本游戏即表示您同意本政策所述内容；如不同意，请停止安装或使用本游戏。</p>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:32">
+    <h2 data-inspector-id="html:98b473cd:33">二、我们收集的信息</h2>
+    <p data-inspector-id="html:98b473cd:34">本游戏以单机方式运行，<strong data-inspector-id="html:98b473cd:35">不收集、不上传可识别您身份的个人信息</strong>（如姓名、手机号、位置、通讯录等）。</p>
+    <ul data-inspector-id="html:98b473cd:36">
+      <li data-inspector-id="html:98b473cd:37"><strong data-inspector-id="html:98b473cd:38">本地存档：</strong>游戏进度、关卡记录、得分与设置选项等，仅保存在您当前设备的本地存储中，用于在本机继续游戏；</li>
+      <li data-inspector-id="html:98b473cd:39"><strong data-inspector-id="html:98b473cd:40">无第三方数据收集：</strong>本游戏不接入广告、支付、社交分享或用户画像类第三方 SDK。</li>
+    </ul>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:41">
+    <h2 data-inspector-id="html:98b473cd:42">三、信息的使用与存储</h2>
+    <p data-inspector-id="html:98b473cd:43">上述本地信息仅用于在本机保存进度、还原您的游戏设置，不会被发送至我们的服务器，也不会用于其他用途。</p>
+    <p data-inspector-id="html:98b473cd:44">本地存档保留在您的设备上；当您卸载本游戏或手动清除应用数据时，相关本地存档将随之删除，我们无法从设备之外恢复这些数据。</p>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:45">
+    <h2 data-inspector-id="html:98b473cd:46">四、信息共享与披露</h2>
+    <p data-inspector-id="html:98b473cd:47">由于本游戏不收集个人信息，我们不会向任何第三方出售、出租或共享您的个人信息，也不会用于广告投放或用户画像。仅在法律法规明确要求时，才会依法配合提供相关信息。</p>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:48">
+    <h2 data-inspector-id="html:98b473cd:49">五、未成年人保护</h2>
+    <p data-inspector-id="html:98b473cd:50">本游戏为轻松休闲的单机体验，适合全年龄段玩家。请监护人引导未成年人合理安排游戏时间；游戏不提供任何需要注册账号或填写个人信息的功能。</p>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:51">
+    <h2 data-inspector-id="html:98b473cd:52">六、政策更新</h2>
+    <p data-inspector-id="html:98b473cd:53">如本政策发生变更，我们将在游戏更新或相关页面公布新版本。重大变更将在更新说明中予以提示，请您留意查阅最新版本。</p>
+  </section>
+
+  <section class="block" data-inspector-id="html:98b473cd:54">
+    <h2 data-inspector-id="html:98b473cd:55">七、联系我们</h2>
+    <div class="contact-card" data-inspector-id="html:98b473cd:56">
+      <h3 data-inspector-id="html:98b473cd:57">星摇坊 · StarRoll Studio</h3>
+      <p data-inspector-id="html:98b473cd:58">如对本政策有任何疑问或反馈，可通过以下邮箱联系我们：</p>
+      <a class="mail" href="mailto:jangcaixia@gmail.com" data-inspector-id="html:98b473cd:59">jangcaixia@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer data-inspector-id="html:98b473cd:60">
+  <div class="container footer-inner" data-inspector-id="html:98b473cd:61">
+    <span class="slogan" data-inspector-id="html:98b473cd:62">摇动星轨，开启未知一局</span>
+    <span class="copy" data-inspector-id="html:98b473cd:63">© 2026 StarRoll Studio. All rights reserved.</span>
+  </div>
+</footer>
+
+
+
+<div data-miaoda-overlay=""></div><div data-miaoda-overlay="" data-ccm-header-backdrop="" aria-hidden="true" style="position: fixed; top: 0px; left: 0px; right: 0px; height: 0px; pointer-events: none; z-index: 9999998; background: rgb(26, 26, 26); transition: none;"></div><div data-miaoda-overlay="" data-miaoda-comment-overlay="" style="position: absolute; top: 0px; left: 0px; width: 0px; height: 0px; overflow: visible; pointer-events: none; z-index: 9999999;"></div></body></html>
